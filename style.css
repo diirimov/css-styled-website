@@ -1,0 +1,72 @@
+/* ========== Base / body ========== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* ========== Header ========== */
+header {
+  background-color: #1f2937; /* тёмный фон */
+  padding: 16px;
+}
+
+/* ========== Nav ========== */
+nav {
+  background-color: #111827; /* ещё темнее */
+  padding: 10px 16px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+/* ========== Main ========== */
+main {
+  background-color: #f3f4f6; /* светлый фон */
+  font-size: 18px;
+  padding: 16px;
+}
+
+/* ========== Footer ========== */
+footer {
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 12px 16px;
+}
+
+/* ========== h1 ========== */
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* ========== p ========== */
+p {
+  line-height: 1.6;
+}
+
+/* ========== li (display + width) ========== */
+li {
+  display: inline-block;
+  width: 30%;
+  margin: 6px 6px 6px 0;
+  vertical-align: top;
+}
+
+/* чтобы список выглядел аккуратно */
+ul {
+  padding-left: 20px;
+}
